@@ -1,0 +1,22 @@
+{
+  "skills-main.zip": {
+    "revision": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
+    "sha256": "b8bc1c751abb024f00f04da6e4b57873e035497d2eb0318de947e5a85a7a38cb"
+  },
+  "i-have-adhd-main.zip": {
+    "revision": "e32d02007cdb317887b52327ea66da0cc9c7a319",
+    "sha256": "ea03d38cc5fe863f316ca1e02f2a43f1c0ed7b5188524dc32dd18b455cb8bfef"
+  },
+  "TokenEconomizer-main.zip": {
+    "revision": "7993da53b42288263e2837c96707a2fc30f90066",
+    "sha256": "324aacba751f7f35aa96fafe841bbee5405755a378de346a68533bc20727b688"
+  },
+  "rtk-develop.zip": {
+    "revision": "0b2392dace1dfe6dd3e6250b10ed16bea91af568",
+    "sha256": "a5911664ad00f8c7c8b80bb2ce0d573be0a3dc7d99d58d1505962385e196fb72"
+  },
+  "rtk.zip": {
+    "url": "https://github.com/rtk-ai/rtk/releases/download/v0.49.0/rtk-x86_64-pc-windows-msvc.zip",
+    "sha256": "cb971046598f0e8bd51f6c27780fcdd2c39a4c459a811bd95b0d77ba8c0d7c9f"
+  }
+}

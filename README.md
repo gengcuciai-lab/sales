@@ -28,3 +28,8 @@ Semak izin dan kandungan secara manual sebelum menghubungi pelanggan.
 Repositori ini awam. Jangan masukkan data pelanggan ke Git.
 Skrip Python berjalan secara tempatan. Jika menggunakan Codex, hasil alat
 boleh diproses oleh perkhidmatan AI. Gunakan data yang dibenarkan sahaja.
+
+## Alat Codex untuk Windows
+
+Lihat [panduan pemasangan](setup/README.md) untuk 40 kemahiran Matt Pocock,
+i-have-adhd, TokenEconomizer dan RTK. Alat ini pilihan untuk pengguna Codex.
